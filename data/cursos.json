@@ -1,0 +1,2503 @@
+{
+  "metadata": {
+    "ano": "2025/2026",
+    "fonte": "DGES - dges.gov.pt",
+    "atualizado": "2026-02-11",
+    "nota": "Dados compilados do portal DGES. Consultar dges.gov.pt para informação oficial atualizada."
+  },
+  "provas": [
+    { "codigo": "01", "nome": "Alemão", "grupo": "Línguas" },
+    { "codigo": "02", "nome": "Biologia e Geologia", "grupo": "Ciências" },
+    { "codigo": "03", "nome": "Desenho", "grupo": "Artes" },
+    { "codigo": "04", "nome": "Economia", "grupo": "Economia e Social" },
+    { "codigo": "05", "nome": "Espanhol", "grupo": "Línguas" },
+    { "codigo": "06", "nome": "Filosofia", "grupo": "Humanidades" },
+    { "codigo": "07", "nome": "Física e Química", "grupo": "Ciências" },
+    { "codigo": "08", "nome": "Francês", "grupo": "Línguas" },
+    { "codigo": "09", "nome": "Geografia", "grupo": "Humanidades" },
+    { "codigo": "10", "nome": "Geometria Descritiva", "grupo": "Artes" },
+    { "codigo": "11", "nome": "História", "grupo": "Humanidades" },
+    { "codigo": "12", "nome": "História da Cultura e das Artes", "grupo": "Artes" },
+    { "codigo": "13", "nome": "Inglês", "grupo": "Línguas" },
+    { "codigo": "14", "nome": "Latim", "grupo": "Línguas" },
+    { "codigo": "15", "nome": "Literatura Portuguesa", "grupo": "Humanidades" },
+    { "codigo": "16", "nome": "Matemática", "grupo": "Ciências" },
+    { "codigo": "17", "nome": "Matemática Aplicada às Ciências Sociais", "grupo": "Economia e Social" },
+    { "codigo": "18", "nome": "Português", "grupo": "Humanidades" },
+    { "codigo": "19", "nome": "Matemática A", "grupo": "Ciências" },
+    { "codigo": "20", "nome": "Mandarim", "grupo": "Línguas" },
+    { "codigo": "21", "nome": "Italiano", "grupo": "Línguas" }
+  ],
+  "cursos": [
+    {
+      "nome": "Engenharia Informática e de Computadores",
+      "instituicao": "Instituto Superior Técnico - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 135
+    },
+    {
+      "nome": "Engenharia Mecânica",
+      "instituicao": "Instituto Superior Técnico - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 100
+    },
+    {
+      "nome": "Engenharia Civil",
+      "instituicao": "Instituto Superior Técnico - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 90
+    },
+    {
+      "nome": "Engenharia Eletrotécnica e de Computadores",
+      "instituicao": "Instituto Superior Técnico - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 110
+    },
+    {
+      "nome": "Engenharia Biomédica",
+      "instituicao": "Instituto Superior Técnico - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["02", "07"] }
+      ],
+      "vagas": 45
+    },
+    {
+      "nome": "Arquitectura",
+      "instituicao": "Instituto Superior Técnico - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["10", "19"] },
+        { "obrigatorias": 1, "opcoes": ["03", "07"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Medicina",
+      "instituicao": "Faculdade de Medicina - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 330
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Faculdade de Direito - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 450
+    },
+    {
+      "nome": "Economia",
+      "instituicao": "ISEG - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 200
+    },
+    {
+      "nome": "Gestão",
+      "instituicao": "ISEG - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 230
+    },
+    {
+      "nome": "Psicologia",
+      "instituicao": "Faculdade de Psicologia - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "19", "18"] }
+      ],
+      "vagas": 180
+    },
+    {
+      "nome": "Biologia",
+      "instituicao": "Faculdade de Ciências - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 100
+    },
+    {
+      "nome": "Química",
+      "instituicao": "Faculdade de Ciências - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07"] },
+        { "obrigatorias": 1, "opcoes": ["02", "19"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Física",
+      "instituicao": "Faculdade de Ciências - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Matemática",
+      "instituicao": "Faculdade de Ciências - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Faculdade de Ciências - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 80
+    },
+    {
+      "nome": "Ciências Farmacêuticas",
+      "instituicao": "Faculdade de Farmácia - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 160
+    },
+    {
+      "nome": "Medicina Dentária",
+      "instituicao": "Faculdade de Medicina Dentária - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Arquitectura",
+      "instituicao": "Faculdade de Arquitectura - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "10"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19", "11"] }
+      ],
+      "vagas": 100
+    },
+    {
+      "nome": "História",
+      "instituicao": "Faculdade de Letras - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11"] }
+      ],
+      "vagas": 85
+    },
+    {
+      "nome": "Filosofia",
+      "instituicao": "Faculdade de Letras - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 45
+    },
+    {
+      "nome": "Línguas, Literaturas e Culturas",
+      "instituicao": "Faculdade de Letras - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["13", "18", "15"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Geografia",
+      "instituicao": "IGOT - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["09", "19", "11"] }
+      ],
+      "vagas": 70
+    },
+    {
+      "nome": "Ciência Política",
+      "instituicao": "ISCSP - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11", "18", "09"] }
+      ],
+      "vagas": 65
+    },
+    {
+      "nome": "Engenharia Informática e Computação",
+      "instituicao": "FEUP - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 115
+    },
+    {
+      "nome": "Engenharia Mecânica",
+      "instituicao": "FEUP - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 100
+    },
+    {
+      "nome": "Engenharia Civil",
+      "instituicao": "FEUP - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 80
+    },
+    {
+      "nome": "Engenharia Eletrotécnica e de Computadores",
+      "instituicao": "FEUP - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 85
+    },
+    {
+      "nome": "Engenharia Química",
+      "instituicao": "FEUP - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["02", "07"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Medicina",
+      "instituicao": "Faculdade de Medicina - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 260
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Faculdade de Direito - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 240
+    },
+    {
+      "nome": "Economia",
+      "instituicao": "FEP - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 185
+    },
+    {
+      "nome": "Gestão",
+      "instituicao": "FEP - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 150
+    },
+    {
+      "nome": "Psicologia",
+      "instituicao": "FPCE - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "19", "18"] }
+      ],
+      "vagas": 130
+    },
+    {
+      "nome": "Biologia",
+      "instituicao": "Faculdade de Ciências - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 80
+    },
+    {
+      "nome": "Ciências da Comunicação",
+      "instituicao": "Faculdade de Letras - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Arquitectura",
+      "instituicao": "FAUP - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "10"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19", "11"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Ciências Farmacêuticas",
+      "instituicao": "Faculdade de Farmácia - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 130
+    },
+    {
+      "nome": "História",
+      "instituicao": "Faculdade de Letras - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11"] }
+      ],
+      "vagas": 65
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Coimbra",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 85
+    },
+    {
+      "nome": "Medicina",
+      "instituicao": "Faculdade de Medicina - Universidade de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Coimbra",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 300
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Faculdade de Direito - Universidade de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Coimbra",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 350
+    },
+    {
+      "nome": "Economia",
+      "instituicao": "FEUC - Universidade de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Coimbra",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Psicologia",
+      "instituicao": "FPCE - Universidade de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Coimbra",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "19", "18"] }
+      ],
+      "vagas": 110
+    },
+    {
+      "nome": "Ciências Farmacêuticas",
+      "instituicao": "Faculdade de Farmácia - Universidade de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Coimbra",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Engenharia Mecânica",
+      "instituicao": "Universidade de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Coimbra",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Biologia",
+      "instituicao": "Universidade de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Coimbra",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 65
+    },
+    {
+      "nome": "Arquitectura",
+      "instituicao": "Universidade de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Coimbra",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "10"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade do Minho",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Braga",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 90
+    },
+    {
+      "nome": "Medicina",
+      "instituicao": "Universidade do Minho",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Braga",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Universidade do Minho",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Braga",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11", "18"] }
+      ],
+      "vagas": 150
+    },
+    {
+      "nome": "Psicologia",
+      "instituicao": "Universidade do Minho",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Braga",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "18"] }
+      ],
+      "vagas": 80
+    },
+    {
+      "nome": "Engenharia Civil",
+      "instituicao": "Universidade do Minho",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Braga",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Economia",
+      "instituicao": "Universidade do Minho",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Braga",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] }
+      ],
+      "vagas": 80
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade de Aveiro",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Aveiro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 70
+    },
+    {
+      "nome": "Engenharia Mecânica",
+      "instituicao": "Universidade de Aveiro",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Aveiro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Biologia",
+      "instituicao": "Universidade de Aveiro",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Aveiro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 45
+    },
+    {
+      "nome": "Medicina",
+      "instituicao": "Universidade da Beira Interior",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Castelo Branco",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 150
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade da Beira Interior",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Castelo Branco",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Medicina",
+      "instituicao": "Universidade do Algarve",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Faro",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade do Algarve",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Faro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Biologia Marinha",
+      "instituicao": "Universidade do Algarve",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Faro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade de Évora",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Évora",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Biologia",
+      "instituicao": "Universidade de Évora",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Évora",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Arquitectura Paisagista",
+      "instituicao": "Universidade de Évora",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Évora",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "03", "10"] }
+      ],
+      "vagas": 25
+    },
+    {
+      "nome": "Medicina",
+      "instituicao": "NOVA Medical School - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 260
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "FCT - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 75
+    },
+    {
+      "nome": "Engenharia Civil",
+      "instituicao": "FCT - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Economia",
+      "instituicao": "Nova SBE - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 210
+    },
+    {
+      "nome": "Gestão",
+      "instituicao": "Nova SBE - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 200
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Faculdade de Direito - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 200
+    },
+    {
+      "nome": "Ciências da Comunicação",
+      "instituicao": "FCSH - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Sociologia",
+      "instituicao": "FCSH - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11", "17", "18"] }
+      ],
+      "vagas": 45
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "ISCTE - Instituto Universitário de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 75
+    },
+    {
+      "nome": "Gestão",
+      "instituicao": "ISCTE - Instituto Universitário de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 160
+    },
+    {
+      "nome": "Economia",
+      "instituicao": "ISCTE - Instituto Universitário de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 100
+    },
+    {
+      "nome": "Ciência Política e Relações Internacionais",
+      "instituicao": "ISCTE - Instituto Universitário de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11", "18", "09"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "ISEP - Instituto Superior de Engenharia do Porto",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Engenharia Mecânica",
+      "instituicao": "ISEP - Instituto Superior de Engenharia do Porto",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 65
+    },
+    {
+      "nome": "Engenharia Civil",
+      "instituicao": "ISEP - Instituto Superior de Engenharia do Porto",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "ISEL - Instituto Superior de Engenharia de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 100
+    },
+    {
+      "nome": "Engenharia Mecânica",
+      "instituicao": "ISEL - Instituto Superior de Engenharia de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Engenharia Civil",
+      "instituicao": "ISEL - Instituto Superior de Engenharia de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Contabilidade e Administração",
+      "instituicao": "ISCAL - Instituto Politécnico de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Escola Superior de Enfermagem de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 300
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Escola Superior de Enfermagem do Porto",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 250
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Escola Superior de Enfermagem de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Coimbra",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 280
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Instituto Politécnico de Leiria",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Leiria",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Instituto Politécnico de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Coimbra",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Instituto Politécnico de Setúbal",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Setúbal",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 45
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Instituto Politécnico de Viseu",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Viseu",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Instituto Politécnico de Bragança",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Bragança",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Instituto Politécnico de Leiria",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Leiria",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 80
+    },
+    {
+      "nome": "Educação Básica",
+      "instituicao": "Instituto Politécnico de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["18"] },
+        { "obrigatorias": 1, "opcoes": ["19", "11"] }
+      ],
+      "vagas": 80
+    },
+    {
+      "nome": "Educação Básica",
+      "instituicao": "Instituto Politécnico do Porto",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["18"] },
+        { "obrigatorias": 1, "opcoes": ["19", "11"] }
+      ],
+      "vagas": 70
+    },
+    {
+      "nome": "Design de Comunicação",
+      "instituicao": "Faculdade de Belas-Artes - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "10", "12"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Pintura",
+      "instituicao": "Faculdade de Belas-Artes - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "12"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Escultura",
+      "instituicao": "Faculdade de Belas-Artes - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "12"] }
+      ],
+      "vagas": 25
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade de Trás-os-Montes e Alto Douro",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Vila Real",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] }
+      ],
+      "vagas": 45
+    },
+    {
+      "nome": "Medicina Veterinária",
+      "instituicao": "Universidade de Trás-os-Montes e Alto Douro",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Vila Real",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 75
+    },
+    {
+      "nome": "Medicina Veterinária",
+      "instituicao": "Faculdade de Medicina Veterinária - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 110
+    },
+    {
+      "nome": "Ciências da Comunicação",
+      "instituicao": "Universidade do Minho",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Braga",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Instituto Politécnico de Santarém",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Santarém",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Instituto Politécnico de Santarém",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Santarém",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Instituto Politécnico de Castelo Branco",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Castelo Branco",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Instituto Politécnico de Castelo Branco",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Castelo Branco",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Design",
+      "instituicao": "Universidade de Aveiro",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Aveiro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "10", "12"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Turismo",
+      "instituicao": "Universidade do Algarve",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Faro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "09", "18"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Instituto Politécnico da Guarda",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Guarda",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Instituto Politécnico da Guarda",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Guarda",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Instituto Politécnico de Viana do Castelo",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Viana do Castelo",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Instituto Politécnico de Viana do Castelo",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Viana do Castelo",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Instituto Politécnico de Portalegre",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Portalegre",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Instituto Politécnico de Beja",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Beja",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade dos Açores",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "R.A. Açores",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] }
+      ],
+      "vagas": 25
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Universidade dos Açores",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "R.A. Açores",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Biologia",
+      "instituicao": "Universidade dos Açores",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "R.A. Açores",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 25
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade da Madeira",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "R.A. Madeira",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Universidade da Madeira",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "R.A. Madeira",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Medicina",
+      "instituicao": "Universidade Católica Portuguesa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 100
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Universidade Católica Portuguesa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 150
+    },
+    {
+      "nome": "Gestão",
+      "instituicao": "Universidade Católica Portuguesa - Católica Lisbon",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 200
+    },
+    {
+      "nome": "Economia",
+      "instituicao": "Universidade Católica Portuguesa - Católica Lisbon",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 90
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Universidade Católica Portuguesa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Gestão",
+      "instituicao": "Universidade Católica Portuguesa - Católica Porto",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Medicina Dentária",
+      "instituicao": "Universidade Católica Portuguesa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Viseu",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade Lusófona",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 80
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Universidade Lusófona",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 100
+    },
+    {
+      "nome": "Psicologia",
+      "instituicao": "Universidade Lusófona",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "18"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Cinema e Artes dos Media",
+      "instituicao": "Universidade Lusófona",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["12", "18"] }
+      ],
+      "vagas": 45
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade Lusófona do Porto",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Universidade Lusíada - Lisboa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 70
+    },
+    {
+      "nome": "Arquitectura",
+      "instituicao": "Universidade Lusíada - Lisboa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "10"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Gestão",
+      "instituicao": "Universidade Lusíada - Lisboa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Universidade Lusíada - Porto",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Medicina",
+      "instituicao": "Universidade Católica Portuguesa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Medicina Dentária",
+      "instituicao": "Instituto Universitário Egas Moniz",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Setúbal",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 80
+    },
+    {
+      "nome": "Ciências Farmacêuticas",
+      "instituicao": "Instituto Universitário Egas Moniz",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Setúbal",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Psicologia",
+      "instituicao": "ISPA - Instituto Universitário",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "19", "18"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade Europeia",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Gestão",
+      "instituicao": "Universidade Europeia",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 80
+    },
+    {
+      "nome": "Design",
+      "instituicao": "Universidade Europeia",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "10", "12"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Psicologia",
+      "instituicao": "Universidade Autónoma de Lisboa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "18"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Universidade Autónoma de Lisboa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Relações Internacionais",
+      "instituicao": "Universidade Autónoma de Lisboa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["09", "11", "18"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Medicina Dentária",
+      "instituicao": "Instituto Universitário de Ciências da Saúde",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 70
+    },
+    {
+      "nome": "Ciências Farmacêuticas",
+      "instituicao": "Instituto Universitário de Ciências da Saúde",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Instituto Universitário de Ciências da Saúde",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 100
+    },
+    {
+      "nome": "Enfermagem",
+      "instituicao": "Universidade Fernando Pessoa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Ciências da Comunicação",
+      "instituicao": "Universidade Fernando Pessoa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade Fernando Pessoa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Engenharia Informática",
+      "instituicao": "Universidade Portucalense",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Direito",
+      "instituicao": "Universidade Portucalense",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Turismo",
+      "instituicao": "Universidade Portucalense",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "09", "18"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Desporto",
+      "instituicao": "Faculdade de Desporto - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "07"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Ciências do Desporto",
+      "instituicao": "Faculdade de Motricidade Humana - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "07"] }
+      ],
+      "vagas": 100
+    },
+    {
+      "nome": "Nutrição",
+      "instituicao": "Faculdade de Ciências da Nutrição - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Gestão de Empresas",
+      "instituicao": "Instituto Politécnico de Leiria",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Leiria",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Contabilidade e Finanças",
+      "instituicao": "Instituto Politécnico do Porto",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] }
+      ],
+      "vagas": 70
+    },
+    {
+      "nome": "Solicitadoria",
+      "instituicao": "Instituto Politécnico de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11", "18"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Comunicação Social",
+      "instituicao": "Instituto Politécnico de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11", "18"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Engenharia Alimentar",
+      "instituicao": "Instituto Politécnico de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Coimbra",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "07", "19"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Engenharia Agronómica",
+      "instituicao": "Instituto Superior de Agronomia - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Ciência e Engenharia do Ambiente",
+      "instituicao": "FCT - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "07", "19"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Relações Internacionais",
+      "instituicao": "FCSH - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11", "09", "18"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Tradução",
+      "instituicao": "FCSH - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["13", "18", "15"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Engenharia e Gestão Industrial",
+      "instituicao": "Instituto Superior Técnico - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 70
+    },
+    {
+      "nome": "Engenharia Química",
+      "instituicao": "Instituto Superior Técnico - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["02", "07"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Matemática Aplicada e Computação",
+      "instituicao": "Instituto Superior Técnico - Universidade de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Gestão",
+      "instituicao": "Universidade Católica Portuguesa - Católica Porto",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] },
+        { "obrigatorias": 1, "opcoes": ["18"] }
+      ],
+      "vagas": 120
+    },
+    {
+      "nome": "Ciências Biomédicas",
+      "instituicao": "Universidade do Algarve",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Faro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Engenharia Civil",
+      "instituicao": "Universidade de Aveiro",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Aveiro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 45
+    },
+    {
+      "nome": "Línguas e Relações Empresariais",
+      "instituicao": "Universidade de Aveiro",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Aveiro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["13", "18"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Ciências da Educação",
+      "instituicao": "FPCE - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 50
+    },
+    {
+      "nome": "Estudos Europeus",
+      "instituicao": "Faculdade de Letras - Universidade de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Coimbra",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11", "09", "18"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Gestão de Informação",
+      "instituicao": "Universidade de Aveiro",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Aveiro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Ciência de Dados",
+      "instituicao": "FCT - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 45
+    },
+    {
+      "nome": "Inteligência Artificial",
+      "instituicao": "Faculdade de Ciências - Universidade do Porto",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Ciências da Linguagem",
+      "instituicao": "FCSH - Universidade Nova de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["13", "15", "18"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Gestão Hoteleira",
+      "instituicao": "Instituto Politécnico de Leiria",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Leiria",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "09", "18"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Marketing",
+      "instituicao": "Instituto Politécnico de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19", "18"] }
+      ],
+      "vagas": 55
+    },
+    {
+      "nome": "Engenharia e Gestão Industrial",
+      "instituicao": "Universidade de Aveiro",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Aveiro",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["19"] },
+        { "obrigatorias": 1, "opcoes": ["07", "16"] }
+      ],
+      "vagas": 45
+    },
+    {
+      "nome": "Farmácia",
+      "instituicao": "Instituto Politécnico de Coimbra",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Coimbra",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Ciências Biomédicas Laboratoriais",
+      "instituicao": "Instituto Politécnico de Lisboa",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 60
+    },
+    {
+      "nome": "Fisioterapia",
+      "instituicao": "Instituto Politécnico de Setúbal",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Setúbal",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Terapia da Fala",
+      "instituicao": "Instituto Politécnico de Setúbal",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Setúbal",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "18"] }
+      ],
+      "vagas": 25
+    },
+    {
+      "nome": "Serviço Social",
+      "instituicao": "Instituto Politécnico de Leiria",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Leiria",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["11", "17", "18"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Animação Cultural",
+      "instituicao": "Instituto Politécnico de Portalegre",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Portalegre",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 25
+    },
+    {
+      "nome": "Engenharia Agronómica",
+      "instituicao": "Instituto Politécnico de Beja",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Beja",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "07", "19"] }
+      ],
+      "vagas": 25
+    },
+    {
+      "nome": "Design de Jogos Digitais",
+      "instituicao": "Instituto Politécnico de Bragança",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Bragança",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "07", "19"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Multimédia",
+      "instituicao": "Universidade Europeia",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "12", "18"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Arquitectura",
+      "instituicao": "Universidade Fernando Pessoa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Mestrado Integrado",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["03", "10"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Criminologia",
+      "instituicao": "Universidade Fernando Pessoa",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Porto",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["06", "11", "18"] }
+      ],
+      "vagas": 40
+    },
+    {
+      "nome": "Ciências da Nutrição",
+      "instituicao": "Universidade Lusófona",
+      "tipo": "Privado",
+      "subtipo": "Universitário",
+      "distrito": "Lisboa",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02"] },
+        { "obrigatorias": 1, "opcoes": ["07", "19"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Gestão de Recursos Humanos",
+      "instituicao": "Instituto Politécnico de Setúbal",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Setúbal",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "18"] }
+      ],
+      "vagas": 35
+    },
+    {
+      "nome": "Tecnologias de Informação e Comunicação",
+      "instituicao": "Instituto Politécnico de Beja",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Beja",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["07", "16", "19"] }
+      ],
+      "vagas": 25
+    },
+    {
+      "nome": "Desporto",
+      "instituicao": "Instituto Politécnico de Viseu",
+      "tipo": "Público",
+      "subtipo": "Politécnico",
+      "distrito": "Viseu",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["02", "07"] }
+      ],
+      "vagas": 30
+    },
+    {
+      "nome": "Gestão",
+      "instituicao": "Universidade da Beira Interior",
+      "tipo": "Público",
+      "subtipo": "Universitário",
+      "distrito": "Castelo Branco",
+      "grau": "Licenciatura",
+      "provasIngresso": [
+        { "obrigatorias": 1, "opcoes": ["04", "19"] }
+      ],
+      "vagas": 50
+    }
+  ]
+}

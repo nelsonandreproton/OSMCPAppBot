@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesquisa de Cursos por Provas de Ingresso</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>Pesquisa de Cursos Superiores</h1>
+      <p class="subtitle">Seleciona as provas de ingresso que realizaste e descobre os cursos disponíveis</p>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <aside class="sidebar">
+      <section class="filter-section">
+        <h2>Provas de Ingresso</h2>
+        <input type="text" id="search-provas" class="search-input" placeholder="Pesquisar prova...">
+        <div id="provas-list" class="provas-list"></div>
+      </section>
+
+      <section class="filter-section">
+        <h2>Filtros</h2>
+
+        <div class="filter-group">
+          <h3>Distrito</h3>
+          <select id="filter-distrito" multiple>
+            <option value="">Todos os distritos</option>
+          </select>
+          <button id="clear-distrito" class="btn-clear" type="button">Limpar</button>
+        </div>
+
+        <div class="filter-group">
+          <h3>Tipo de Ensino</h3>
+          <label class="checkbox-label">
+            <input type="checkbox" id="filter-publico" checked>
+            Público
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="filter-privado" checked>
+            Privado
+          </label>
+        </div>
+
+        <div class="filter-group">
+          <h3>Subsistema</h3>
+          <label class="checkbox-label">
+            <input type="checkbox" id="filter-universitario" checked>
+            Universitário
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="filter-politecnico" checked>
+            Politécnico
+          </label>
+        </div>
+
+        <div class="filter-group">
+          <h3>Grau</h3>
+          <label class="checkbox-label">
+            <input type="checkbox" id="filter-licenciatura" checked>
+            Licenciatura
+          </label>
+          <label class="checkbox-label">
+            <input type="checkbox" id="filter-mestrado" checked>
+            Mestrado Integrado
+          </label>
+        </div>
+      </section>
+
+      <button id="btn-clear-all" class="btn-reset" type="button">Limpar tudo</button>
+    </aside>
+
+    <section class="results">
+      <div class="results-header">
+        <div class="results-count" id="results-count">Seleciona pelo menos uma prova de ingresso</div>
+        <div class="results-sort">
+          <label for="sort-by">Ordenar por:</label>
+          <select id="sort-by">
+            <option value="nome">Nome do curso</option>
+            <option value="instituicao">Instituição</option>
+            <option value="distrito">Distrito</option>
+            <option value="vagas-desc">Vagas (mais)</option>
+            <option value="vagas-asc">Vagas (menos)</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="results-list" class="results-list">
+        <div class="empty-state">
+          <div class="empty-icon">&#x1F393;</div>
+          <p>Seleciona as provas de ingresso que realizaste para ver os cursos compatíveis.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Dados baseados no portal <a href="https://dges.gov.pt/guias/" target="_blank" rel="noopener">DGES</a> (2025/2026). Consultar o site oficial para informação atualizada.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
